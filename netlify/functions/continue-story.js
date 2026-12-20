@@ -77,7 +77,8 @@ exports.handler = async (event, context) => {
                 'Authorization': `Bearer ${apiKey}`
             },
             body: JSON.stringify({
-                model: 'gpt-4o-mini',
+                model: 'gpt-6-luna',
+                reasoning_effort: 'none',
                 messages: [
                     {
                         role: 'system',
@@ -89,7 +90,7 @@ exports.handler = async (event, context) => {
                     }
                 ],
                 temperature: 0.8,
-                max_tokens: 150
+                max_completion_tokens: 150
             })
         });
 
