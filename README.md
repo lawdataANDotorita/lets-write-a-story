@@ -53,7 +53,7 @@ A playful chat interface where:
 
 ## 🔧 Technical Details
 
-- **Model**: gpt-4o-mini (fast and creative!)
+- **Model**: gpt-6-luna (fast and creative!)
 - **Frontend**: Vanilla JavaScript (no dependencies!)
 - **Backend**: Netlify serverless functions
 - **API**: OpenAI Chat Completions API
